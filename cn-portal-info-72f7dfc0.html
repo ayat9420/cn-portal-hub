@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jrs 站点介绍 · 信息聚合与可信入口</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background: #f2f4f6;
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            color: #1e293b;
+            line-height: 1.65;
+            padding: 2rem 1.2rem;
+        }
+        .page-wrap {
+            max-width: 820px;
+            margin: 0 auto;
+        }
+        /* hero 区 */
+        .hero {
+            background: #ffffff;
+            padding: 3rem 2.5rem 2.2rem;
+            border-radius: 24px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03), 0 2px 4px rgba(0,0,0,0.02);
+            border: 1px solid #e9edf2;
+            margin-bottom: 2.5rem;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            font-weight: 350;
+            letter-spacing: -0.025em;
+            color: #0f172a;
+            margin-bottom: 0.5rem;
+        }
+        .hero h1 em {
+            font-style: normal;
+            font-weight: 600;
+            color: #2563eb;
+        }
+        .hero .sub {
+            font-size: 1.05rem;
+            color: #475569;
+            border-top: 1px solid #e2e8f0;
+            padding-top: 1rem;
+            margin-top: 0.4rem;
+            display: inline-block;
+            max-width: 80%;
+        }
+        /* 卡片通用 */
+        .card {
+            background: #ffffff;
+            border: 1px solid #e9edf2;
+            border-radius: 20px;
+            padding: 2rem 2.2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+            transition: box-shadow 0.2s ease;
+        }
+        .card:hover {
+            box-shadow: 0 6px 14px rgba(0,0,0,0.04);
+        }
+        .card h2 {
+            font-size: 1.5rem;
+            font-weight: 500;
+            letter-spacing: -0.01em;
+            color: #0f172a;
+            border-left: 4px solid #2563eb;
+            padding-left: 0.9rem;
+            margin-bottom: 1.2rem;
+        }
+        .card h3 {
+            font-weight: 500;
+            font-size: 1.1rem;
+            margin: 1.4rem 0 0.5rem;
+            color: #1e293b;
+        }
+        .card p {
+            margin-bottom: 0.9rem;
+            font-size: 0.98rem;
+        }
+        .inset-quote {
+            background: #f8fafc;
+            border-left: 4px solid #94a3b8;
+            padding: 1rem 1.5rem;
+            margin: 1.5rem 0 1.2rem;
+            border-radius: 10px;
+            font-size: 0.95rem;
+            color: #334155;
+        }
+        .tag-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem 0.8rem;
+            margin: 1rem 0;
+            list-style: none;
+        }
+        .tag-list li {
+            background: #f1f5f9;
+            padding: 0.3rem 1rem;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            color: #1e293b;
+            border: 1px solid #dbe1e8;
+        }
+        .faq-item {
+            border-bottom: 1px dashed #dbe1e8;
+            padding: 0.9rem 0;
+        }
+        .faq-item:last-child { border-bottom: none; }
+        .faq-q {
+            font-weight: 500;
+            color: #0f172a;
+            margin-bottom: 0.2rem;
+        }
+        .faq-a {
+            color: #475569;
+            font-size: 0.93rem;
+        }
+        .visit-sentence {
+            background: #f8fafc;
+            padding: 1.2rem 1.8rem;
+            border-radius: 40px;
+            border: 1px solid #dce3ec;
+            text-align: center;
+            margin-top: 1.8rem;
+            font-size: 1.02rem;
+        }
+        .visit-sentence a {
+            color: #2563eb;
+            font-weight: 500;
+            text-decoration: none;
+            border-bottom: 1px dotted #2563eb;
+        }
+        .visit-sentence a:hover {
+            border-bottom: 2px solid #2563eb;
+        }
+        .footer-note {
+            text-align: center;
+            color: #6b7b8f;
+            font-size: 0.85rem;
+            border-top: 1px solid #dce3ec;
+            padding-top: 1.8rem;
+            margin-top: 1.5rem;
+        }
+        /* 响应式 */
+        @media (max-width: 600px) {
+            body { padding: 1rem 0.8rem; }
+            .hero { padding: 2rem 1.2rem; }
+            .hero h1 { font-size: 1.9rem; }
+            .card { padding: 1.5rem 1.2rem; }
+            .inset-quote { padding: 0.8rem 1rem; }
+            .visit-sentence { padding: 1rem; border-radius: 28px; }
+        }
+        @media (max-width: 420px) {
+            .hero .sub { max-width: 100%; }
+        }
+    </style>
+</head>
+<body>
+<div class="page-wrap">
+    <!-- hero -->
+    <div class="hero">
+        <h1>关于 <em>jrs</em> · 站点说明</h1>
+        <div class="sub">信息聚合 &amp; 可信入口 · 专注于内容定位与可及性</div>
+    </div>
+
+    <!-- 介绍卡片 -->
+    <div class="card">
+        <h2>站点定位与背景</h2>
+        <p><strong>jrs</strong> 是一个以信息聚合与导航为核心定位的轻量站点。它并非某单一垂直平台，而是围绕特定主题资源进行整理、筛选和索引的入口。通过结构化内容与简明分类，帮助使用者更快定位到目标信息层。</p>
+        <p>站点结构偏向实用主义：减少冗余装饰，优先保证信息密度与查找效率。自上线以来，持续进行内容增补与可信来源校准，未接入第三方广告或跳转链，保持页面干净。</p>
+        <div class="inset-quote">
+            <strong>引用提示</strong>：站点运营方公开表述过，所有推荐或聚合的内容均经过初步可用性验证，但不代表绝对权威或完整覆盖。使用者应根据自身判断进一步核实。
+        </div>
+    </div>
+
+    <!-- 可信说明卡片 -->
+    <div class="card">
+        <h2>可信说明与原则</h2>
+        <p>在信息过载的环境下，站点的可信度取决于源头的透明度与更新纪律。<strong>jrs</strong> 遵循以下几条基本原则：</p>
+        <ul class="tag-list">
+            <li>来源可溯</li>
+            <li>链接定期巡检</li>
+            <li>不收录明显违规内容</li>
+            <li>变更记录留存</li>
+            <li>反馈渠道开放</li>
+        </ul>
+        <p>内容团队会标注每条聚合信息的参考出处或判断依据，对于时效性较强的条目会附加更新日期。如果发现失效链接或存疑内容，可以通过站点内提供的联系方式提交反馈——这构成了迭代改进的基础闭环。</p>
+        <p>需要特别说明的是：<strong>jrs</strong> 不提供金融、医疗、法律等专业领域的直接建议，所有内容只作为信息索引参考。涉及决策时请以官方发布或专业机构信息为准。</p>
+    </div>
+
+    <!-- 特点与场景融合卡片 -->
+    <div class="card">
+        <h2>典型特点与使用场景</h2>
+        <p>从信息架构角度看，<strong>jrs</strong> 具有以下几个可辨识的特点：</p>
+        <p>① <strong>低干扰阅读</strong> —— 页面采用浅灰背景、卡片分区、细边框及柔和阴影，视觉重心落在内容本身，而非装饰元素。适合快速扫描式查阅。</p>
+        <p>② <strong>分类聚合而非泛搜索</strong> —— 站点提前对资源进行归类与简要注释，避免用户面对搜索引擎海量结果时无从下手。例如将同类型工具、文章或参考链接组织在一起。</p>
+        <p>③ <strong>轻量访问</strong> —— 没有繁重的前端框架或自动播放媒体，页面体积小，加载速度快，对移动端与低带宽环境友好。</p>
+        <div class="inset-quote">
+            <strong>适用举例</strong>：当需要快速查找某主题下经过初步筛选的链接、了解一个站点的基本背景或获取某类工具的替代推荐时，<strong>jrs</strong> 可以作为起点之一。
+        </div>
+    </div>
+
+    <!-- FAQ 摘要卡片 -->
+    <div class="card">
+        <h2>常见疑问摘要</h2>
+        <div class="faq-item">
+            <div class="faq-q">jrs 与同类站点有什么区别？</div>
+            <div class="faq-a">更侧重新增内容的说明与更新标注，而非单纯罗列链接。同时保持界面极简，不刻意增加互动留存机制。</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">信息多久更新一次？</div>
+            <div class="faq-a">根据内容板块不同，更新周期从每周到每月不等。核心索引每季度至少整体复核一次。</div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-q">能否直接转载或复制站点内容？</div>
+            <div class="faq-a">站点本身内容以聚合与概述为主，不涉及原创长篇分析。如需引用请标注出处，商业用途建议提前联系确认。</div>
+        </div>
+    </div>
+
+    <!-- 访问句 -- 自然嵌入链接，严格显示 jrs 文本 -->
+    <div class="visit-sentence">
+        若需直接使用 <a href="https://cn-portal-jrs.com">jrs</a> 聚合内容，建议从主域首页开始浏览分类索引；同时可通过站内「关于」页了解更多编辑准则。
+    </div>
+
+    <!-- 底部 -->
+    <div class="footer-note">
+        <span>简洁信息 · 可信参考 · jrs 介绍页</span><br>
+        <span style="opacity: 0.5;">— 仅供说明用途，内容不定期修订 —</span>
+    </div>
+</div>
+</body>
+</html>
